@@ -318,6 +318,7 @@ When evaluating cloud AgentOps capabilities, compare:
 - [Back Up Before You Regret](https://arxiv.org/abs/2610.28934) - Introduces RegretBench, showing that coding agents rarely back up state before changing it, and BackUpper, a harness plug-in that cheaply saves affected state beforehand.
 - [SciΠvot](https://arxiv.org/abs/2610.21082) - Benchmark of 248 judgment calls taken from senior researchers' real corrections of LLM research agents on 26 projects, showing that frontier models lean toward the agent's original plan and that four of five score below chance at deciding when to change course.
 - [Evaluating More with Less](https://arxiv.org/abs/2611.34617) - Study of black-box test selection across ten agent benchmarks, comparing fourteen strategies for running a subset of tasks to estimate success rates and surface failures at lower evaluation cost.
+- [Transport-Safe Evaluation of LLM Agents](https://arxiv.org/abs/2611.30742) - Shows that reusing one LLM-judge error rate across agents with different trajectories can bias corrected success rates and rankings, with a human-audit and AIPW correction protocol.
 
 ## Contributors
 
