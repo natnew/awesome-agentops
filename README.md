@@ -170,6 +170,7 @@ Operational topics to cover in production reviews:
 - [LedgerGuard](https://github.com/Val1-IT/Arvanta-Ledgerguard) - Policy checks and human approval bound to a plan version for agent-proposed Postgres writes, with execution keys that stop a retried write from running twice.
 
 - [Kortix](https://kortix.com/) - Open-source CompanyOS that runs AI agents on cloud computers with a per-tool Allow, Ask or Block rule, approval gates and an audit trail, so a person decides which calls run.
+- [Autocode](https://github.com/myurasov/Autocode) - Self-hosted control plane for OpenCode agents with scheduled wakes, per-agent cost caps, and an inbox where agents wait for the owner's approval.
 
 Useful approval patterns:
 
