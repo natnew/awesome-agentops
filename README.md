@@ -188,6 +188,7 @@ Useful approval patterns:
 - [Fly.io](https://fly.io/) - Application runtime useful for globally deployed agent services.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime with persistent sessions, MCP tools, sandbox providers, approvals, credentials, audit logs, and replay.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Self-hosted agent serving runtime that records each request behind an OpenAI- and Anthropic-compatible endpoint, returns a receipt for attaching scores or feedback later, and publishes model or harness updates as versioned, rollback-capable artifacts without a restart.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane that runs agent runtimes such as Hermes and OpenClaw on your own Kubernetes cluster with Helm, lets a team talk to agents from Slack, Teams, Telegram, Discord, or email, and records every conversation, tool call, log, and cost.
 
 ## Cloud AgentOps Platforms
 
