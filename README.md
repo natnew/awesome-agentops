@@ -75,6 +75,7 @@ AgentOps keeps agent behaviour observable, evaluable, constrained, and governabl
 - [Weights & Biases Weave](https://github.com/wandb/weave) - Tracking and evaluation for LLM applications.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source observability platform for LLM usage, cost, latency, and requests.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Session replay, analytics, and observability for AI agents.
+- [Uncoil](https://uncoil.dev/) - Hosted agent tracing with per-run cost and failure tracking; TypeScript (`@uncoil.dev/sdk`) and Python (`uncoil-sdk`) SDKs, EU region (Frankfurt) and a free tier. Disclosure: I build Uncoil.
 - [ax](https://github.com/Necmttn/ax) - Local telemetry and recall graph for AI coding-agent sessions, including cost, tool, skill, routing, hook, and OTLP analytics.
 - [agent-watch](https://github.com/soul-sol/agent-watch) - POSIX shell scripts that classify background coding-agent runs as RUNNING, DONE, FAILED, or STALL and preflight transport versus authentication failures.
 - [Failproof](https://github.com/FailproofAI/failproofai) - Tracing and runtime policy enforcement for coding-agent harnesses such as Claude Code, Cursor, and GitHub Copilot.
