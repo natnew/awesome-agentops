@@ -111,6 +111,7 @@ AgentOps keeps agent behaviour observable, evaluable, constrained, and governabl
 - [EvalShift](https://github.com/evalshift/evalshift-cli) - Open-source CLI and capture SDK that replays recorded agent runs on the current and a candidate model before a model switch, comparing tool calls, outputs and cost with paired significance tests and a CI gate.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded agent traces, A2A AgentCards and MCP tool lists, with per-check evidence and CI reports.
 - [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) - Benchmark for agents that reconstruct full-stack websites through browser exploration, evaluated on appearance and behavior.
+- [AI Agent Evaluation Gate guide](https://noveum.ai/en/blog/ai-agent-evaluation-gate) - Noveum guide with a runnable script that blocks a release in CI when any eval scorer misses its own threshold, instead of averaging scores into one pass rate.
 
 
 
