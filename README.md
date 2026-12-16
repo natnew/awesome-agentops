@@ -170,7 +170,7 @@ Operational topics to cover in production reviews:
 - [LedgerGuard](https://github.com/Val1-IT/Arvanta-Ledgerguard) - Policy checks and human approval bound to a plan version for agent-proposed Postgres writes, with execution keys that stop a retried write from running twice.
 
 - [Kortix](https://kortix.com/) - Open-source CompanyOS that runs AI agents on cloud computers with a per-tool Allow, Ask or Block rule, approval gates and an audit trail, so a person decides which calls run.
-- [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server that drives local Chrome (CDP) or Firefox (WebDriver BiDi) with structured page state and mid-run `human-drives` / `agent-drives` handoff so an operator can take over for logins, 2FA, or CAPTCHAs and return control without dropping the browser session. Commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com/go/gh-agentops?to=pricing)).
+- [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server that drives local Chrome (CDP) or Firefox (WebDriver BiDi) with structured page state and mid-run `human-drives` / `agent-drives` handoff so an operator can take over for logins, 2FA, or CAPTCHAs and return control without dropping the browser session. Commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com)).
 
 Useful approval patterns:
 
