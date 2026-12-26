@@ -244,6 +244,7 @@ When evaluating cloud AgentOps capabilities, compare:
 - [Sentry](https://sentry.io/) - Application error monitoring and performance tracing.
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) - Gateway for model routing, observability, and usage controls.
 - [AgentOps for senior engineers](https://aiarch.dev/agentops-for-senior-engineers) - Guide mapping SRE and DevOps practices (tracing, cost control, least privilege, evals) onto production agents, with two as-built production bugs.
+- [Headroom](https://github.com/headroomlabs-ai/headroom) - Local compression layer that reduces input tokens from tool outputs, logs, and RAG chunks, available as a library, proxy, or MCP server with savings reporting.
 
 ## Incident Response and Governance
 
