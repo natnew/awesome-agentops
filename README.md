@@ -89,6 +89,7 @@ AgentOps keeps agent behaviour observable, evaluable, constrained, and governabl
 - [Flowlines](https://flowlines.ai/) - Hosted analytics for MCP servers and agent sessions that links tool adoption, reported outcomes, and recurring failures to the source sessions.
 - [Black Box](https://tryblackbox.dev/) - Tamper-evident audit log for AI agents that records every model and tool call and can be verified offline with `bbx verify`.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted agent data plane with run records, tool-call observations, and searchable conversations from its coding-agent plugins; conversation recording is opt-in, and plain MCP connections do not capture transcripts.
+- [ctxflow.sh](https://ctxflow.sh/) - Records the document, version, chunk and content hash behind each agent retrieval and flags answers built on stale or deleted sources, so an operator can trace a wrong answer back to its source; Apache-2.0 OpenTelemetry SDKs for Python, Node.js and PHP send data to a hosted backend over OTLP/HTTP.
 
 
 
