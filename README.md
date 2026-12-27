@@ -170,6 +170,7 @@ Operational topics to cover in production reviews:
 - [LedgerGuard](https://github.com/Val1-IT/Arvanta-Ledgerguard) - Policy checks and human approval bound to a plan version for agent-proposed Postgres writes, with execution keys that stop a retried write from running twice.
 
 - [Kortix](https://kortix.com/) - Open-source CompanyOS that runs AI agents on cloud computers with a per-tool Allow, Ask or Block rule, approval gates and an audit trail, so a person decides which calls run.
+- [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) - Free browser tool for finance teams that turns ERP, processes and amount caps into a permission matrix (read-only, propose and approve, auto under cap, human-only) with dual-approval thresholds and instructions to paste into Claude, ChatGPT or Copilot.
 
 Useful approval patterns:
 
