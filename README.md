@@ -189,6 +189,7 @@ Useful approval patterns:
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) - Self-hosted agent runtime with persistent sessions, MCP tools, sandbox providers, approvals, credentials, audit logs, and replay.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Self-hosted agent serving runtime that records each request behind an OpenAI- and Anthropic-compatible endpoint, returns a receipt for attaching scores or feedback later, and publishes model or harness updates as versioned, rollback-capable artifacts without a restart.
 - [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - Self-hosted AI gateway that routes requests across free-tier, paid, and custom providers through one OpenAI-compatible endpoint, with quota tracking, fallback, and prompt compression.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway where apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key, with hard or soft budgets, SSO, roles, audit logs, and request logs.
 
 ## Cloud AgentOps Platforms
 
