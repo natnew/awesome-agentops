@@ -246,6 +246,7 @@ When evaluating cloud AgentOps capabilities, compare:
 - [Vercel AI Gateway](https://vercel.com/ai-gateway) - Gateway for model routing, observability, and usage controls.
 - [AgentOps for senior engineers](https://aiarch.dev/agentops-for-senior-engineers) - Guide mapping SRE and DevOps practices (tracing, cost control, least privilege, evals) onto production agents, with two as-built production bugs.
 - [Headroom](https://github.com/headroomlabs-ai/headroom) - Local compression layer that reduces input tokens from tool outputs, logs, and RAG chunks, available as a library, proxy, or MCP server with savings reporting.
+- [OpenClaw production acceptance test](https://clawbud.ai/blog/openclaw-production-acceptance-test) - Guide to checking the destination for a completed write before retrying an interrupted agent run.
 
 ## Incident Response and Governance
 
